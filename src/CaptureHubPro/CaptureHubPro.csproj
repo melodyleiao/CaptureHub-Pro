@@ -1,0 +1,53 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.26100.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+
+    <AssemblyName>CaptureHubPro</AssemblyName>
+    <RootNamespace>CaptureHub.App</RootNamespace>
+    <ApplicationIcon>assets\capturehub.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+
+    <Version>2.1.0</Version>
+    <FileVersion>2.1.0.0</FileVersion>
+    <AssemblyVersion>2.1.0.0</AssemblyVersion>
+    <Product>CaptureHub Pro</Product>
+    <AssemblyTitle>CaptureHub Pro</AssemblyTitle>
+    <Company>CaptureHub</Company>
+    <Description>CaptureHub Pro 2.1 — 本地截图与录屏工具（框选截图 / 框选录屏 / L+A 录屏快捷键）</Description>
+    <NeutralLanguage>zh-CN</NeutralLanguage>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <SatelliteResourceLanguages>zh-Hans</SatelliteResourceLanguages>
+    <EnableDefaultApplicationDefinition>false</EnableDefaultApplicationDefinition>
+    <EnableDefaultPageItems>false</EnableDefaultPageItems>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ApplicationDefinition Include="App.xaml" />
+    <Page Include="Views\MainWindow.xaml" />
+    <Page Include="Views\SettingsWindow.xaml" />
+    <Page Include="Themes\Styles.xaml" />
+    <Resource Include="assets\capturehub.ico" />
+    <None Include="app.manifest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="ScreenRecorderLib"><HintPath>lib\ScreenRecorderLib.dll</HintPath></Reference>
+    <Reference Include="Vortice.Direct3D11"><HintPath>lib\Vortice.Direct3D11.dll</HintPath></Reference>
+    <Reference Include="Vortice.DirectX"><HintPath>lib\Vortice.DirectX.dll</HintPath></Reference>
+    <Reference Include="Vortice.DXGI"><HintPath>lib\Vortice.DXGI.dll</HintPath></Reference>
+    <Reference Include="Vortice.Mathematics"><HintPath>lib\Vortice.Mathematics.dll</HintPath></Reference>
+    <Reference Include="SharpGen.Runtime"><HintPath>lib\SharpGen.Runtime.dll</HintPath></Reference>
+    <Reference Include="SharpGen.Runtime.COM"><HintPath>lib\SharpGen.Runtime.COM.dll</HintPath></Reference>
+    <Reference Include="WinRT.Runtime"><HintPath>lib\WinRT.Runtime.dll</HintPath></Reference>
+    <Reference Include="Microsoft.Windows.SDK.NET"><HintPath>lib\Microsoft.Windows.SDK.NET.dll</HintPath></Reference>
+  </ItemGroup>
+
+</Project>

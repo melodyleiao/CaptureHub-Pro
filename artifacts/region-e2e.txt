@@ -1,0 +1,41 @@
+--- region screenshot drag (300,250) -> (900,700) ---
+injecting mouse drag into overlay
+REGION SCREENSHOT RESULT: 制作过程\verify-run\final-v21\region-e2e\region-media\Photos\Screenshot_20261228_213309.png size=139795 pixels=600x450 expected=600x450 IHDR=600x450 ok=True
+REGION CANCEL RESULT: null as expected ok=True
+--- region recording 640x360 at (300,250) ---
+  snapshot Recording 00:00.00 
+StartRegionAsync state=Recording
+  snapshot Recording 00:00.09 
+  snapshot Recording 00:00.28 
+  snapshot Recording 00:00.49 
+  snapshot Recording 00:00.69 
+  snapshot Recording 00:00.89 
+  snapshot Recording 00:01.08 
+  snapshot Recording 00:01.29 
+  snapshot Recording 00:01.48 
+  snapshot Recording 00:01.69 
+  snapshot Recording 00:01.89 
+  snapshot Recording 00:02.09 
+  snapshot Recording 00:02.29 
+  snapshot Recording 00:02.49 
+  snapshot Paused 00:02.51 
+paused at 00:00:02.5127336
+  snapshot Recording 00:02.51 
+  snapshot Recording 00:02.58 
+  snapshot Recording 00:02.78 
+  snapshot Recording 00:02.98 
+  snapshot Recording 00:03.18 
+  snapshot Recording 00:03.38 
+  snapshot Recording 00:03.58 
+  snapshot Recording 00:03.78 
+  snapshot Recording 00:03.98 
+  snapshot Recording 00:04.18 
+  snapshot Recording 00:04.38 
+  snapshot Recording 00:04.58 
+  snapshot Recording 00:04.78 
+  snapshot Recording 00:04.98 
+  snapshot Finishing 00:05.01 
+  snapshot Idle 00:00.00 
+REGION RECORD RESULT: file=制作过程\verify-run\final-v21\region-e2e\region-media\Videos\Recording_20261228_213310.mp4 bytes=6410367 duration=00:00:05.0164614 summary=H.264 + AAC · 30 FPS · 640×360 · 12 Mbps inspected=640x360 valid=True err= ok=True
+INVALID REGION: state=Failed msg=无法开始录屏。硬件编码优先：选区 200×200 未完整落在同一台显示器内（可能跨越了多屏或超出屏幕边界），请重新框选。；软件 H.264 回退：选区 200×200 未完整落在同一台显示器内（可能跨越了多屏或超出屏幕边界），请重新框选。。请确认当前显示器和扬声器处于可用状态，或尝试结束占用编码器/音频设备的程序后重试。 ok=True
+REGION E2E PASS

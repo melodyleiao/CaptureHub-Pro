@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+
+    <AssemblyName>CaptureHub-Pro-2.1-Setup</AssemblyName>
+    <RootNamespace>CaptureHubPro.Setup</RootNamespace>
+    <ApplicationIcon>..\..\..\src\CaptureHubPro\assets\capturehub.ico</ApplicationIcon>
+
+    <Version>2.1.0.0</Version>
+    <FileVersion>2.1.0.0</FileVersion>
+    <AssemblyVersion>2.1.0.0</AssemblyVersion>
+    <Product>CaptureHub Pro 2.1 安装程序</Product>
+    <AssemblyTitle>CaptureHub Pro 2.1 安装程序</AssemblyTitle>
+    <Company>CaptureHub</Company>
+    <Description>CaptureHub Pro 2.1 单文件安装包：解压到 E:\应用软件\CaptureHub Pro 2.1，并创建桌面/开始菜单快捷方式与卸载信息。</Description>
+    <NeutralLanguage>zh-CN</NeutralLanguage>
+
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>true</SelfContained>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <SatelliteResourceLanguages>zh-Hans</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="payload.zip" LogicalName="CaptureHubPro.payload.zip" />
+  </ItemGroup>
+
+</Project>

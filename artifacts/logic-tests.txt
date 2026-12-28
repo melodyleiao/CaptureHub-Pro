@@ -1,0 +1,75 @@
+PASS  DIR-01 empty rejected
+PASS  DIR-02 relative rejected
+PASS  DIR-03 drive root rejected
+PASS  DIR-04 app dir rejected
+PASS  DIR-05 nested-in-app rejected
+PASS  DIR-06 parent-of-app rejected
+PASS  DIR-07 valid path normalized :: 制作过程\verify-run\final-v21\logic\media
+PASS  DIR-08 existing file rejected
+PASS  DIR-09 invalid characters rejected
+PASS  HK-01 defaults valid
+PASS  HK-02 duplicate detected
+PASS  HK-03 Alt+Tab reserved
+PASS  HK-04 modifier-only rejected
+PASS  HK-05 bare Esc rejected
+PASS  HK-06 display text
+PASS  SET-01 missing file gives defaults without warning
+PASS  SET-02 V1 settings.json migrates
+PASS  SET-03 enum persisted as readable string
+PASS  SET-04 round-trip all options
+PASS  SET-05 .bak created on overwrite
+PASS  SET-06 latest wins
+PASS  SET-07 invalid frame rate rejected
+PASS  SET-08 invalid bitrate rejected
+PASS  SET-09 corrupt main recovers from backup :: 主设置文件未能载入（'t' is an invalid start of a property name. Expected a '"'. Path: $ | LineNumber: 0 | BytePositionInLine: 2.），已从上一份有效备份恢复快捷键、保存位置与录制选项。
+PASS  SET-10 self-heal writes valid main again
+PASS  SET-11 both corrupt -> defaults with warning :: 设置文件与备份均未能载入（主文件：'!' is an invalid start of a value. Path: $ | LineNumber: 0 | BytePositionInLine: 0.；备份：'a' is an invalid start of a value. Path: $ | LineNumber: 0 | BytePositionInLine: 0.），已使用默认设置。
+PASS  INC-01 partial file archived :: 制作过程\verify-run\final-v21\logic\capture-media\Videos\Incomplete\Recording_incomplete_20261228_213249_01234567.mp4
+PASS  INC-02 zero-byte staging cleaned
+PASS  INC-03 startup sweep archives leftovers
+PASS  INC-04 startup sweep ignores normal videos
+PASS  SHOT-01 png saved and verified
+PASS  SHOT-02 pixel dimensions reported
+PASS  SHOT-03 V2 settings forwarded to capture source
+PASS  SHOT-04 same-second collision produces second file
+PASS  SHOT-05 capture failure surfaced
+PASS  VM-01 save applies and persists options :: 设置已保存并立即生效。
+PASS  VM-02 reset defaults restores draft options
+PASS  VM-03 hotkey capture updates draft
+PASS  VM-04 conflicting capture sets error
+PASS  MP4-01 H264+AAC accepted :: 1920x1080
+PASS  MP4-02 silent recording only accepted when audio not requested :: 未发现 AAC 音频轨（mp4a），系统声音可能没有写入。
+PASS  MP4-03 truncation rejected
+PASS  MP4-04 garbage rejected
+PASS  REG-01 drag normalized
+PASS  REG-02 clamp pixel
+PASS  REG-03 intersect clamp
+PASS  REG-04 crop pixels and stride
+PASS  REG-05 crop outside throws
+PASS  REG-06 crop clamps to bounds
+PASS  SHOT-06 region screenshot uses selection pixels :: 制作过程\verify-run\final-v21\logic\shot-media\Photos\Screenshot_20261228_213250_01.png
+PASS  SHOT-07 region PNG header matches
+PASS  SHOT-08 cancel returns null without new file
+PASS  SHOT-09 selection carries physical screen region
+PASS  HK-07 default recording is L+A :: L+A
+PASS  HK-08 L+A settings valid
+PASS  HK-09 chord rejects extra modifiers
+PASS  HK-10 chord rejects same keys
+PASS  HK-11 duplicate chord detected
+PASS  CH-01 L alone does not trigger
+PASS  CH-02 L then A triggers
+PASS  CH-03 auto-repeat does not retrigger
+PASS  CH-04 pressing A again while L held triggers
+PASS  CH-05 after release no trigger
+PASS  CH-06 reverse order A then L triggers
+PASS  CH-07 unrelated X+other does not trigger
+PASS  CH-08 tracker ignores non-chord gestures
+PASS  MIG-01 old F12 default upgraded to L+A :: L+A
+PASS  MIG-02 custom old recording key preserved
+PASS  MIG-03 chord L+A persists across reload
+PASS  VM-05 settings shows L+A default :: L+A
+PASS  VM-06 hotkey idle asks region selection :: calls=1 starts=0 notice=已取消框选录屏，未开始录制。
+PASS  VM-07 selected physical region forwarded to recording :: CaptureRegion { X = 340, Y = 290, Width = 520, Height = 310, IsEmpty = False, Right = 860, Bottom = 600 }
+PASS  VM-08 region commands disabled without region service
+
+===== 73 passed, 0 failed =====

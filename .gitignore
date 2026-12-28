@@ -1,0 +1,19 @@
+# 构建输出
+bin/
+obj/
+dist/
+dist-v21/
+out/
+publish/
+*.user
+.vs/
+.vscode/
+
+# 安装包构建时由 dist 重新生成的载荷与产物（安装包通过 Releases 分发）
+installer/src/Setup/payload.zip
+installer/*.exe
+*.nupkg
+
+# 含真实桌面内容的本地测试产物（不上传公开仓库）
+artifacts/e2e/
+artifacts/smoke-evidence/
